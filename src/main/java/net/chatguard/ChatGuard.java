@@ -76,6 +76,8 @@ public class ChatGuard extends JavaPlugin implements Listener, TabExecutor {
     private volatile boolean notifyProfanity = true;
     private volatile boolean notifyAdvertising = true;
     private volatile boolean notifyConsole = true;
+    private volatile boolean bypassEnabled = true;
+    private volatile boolean bypassOp = true;
 
     // ------------------------------------------------------------------ yasam dongusu
 
@@ -147,6 +149,10 @@ public class ChatGuard extends JavaPlugin implements Listener, TabExecutor {
         notifyProfanity = c.getBoolean("notify.profanity", true);
         notifyAdvertising = c.getBoolean("notify.advertising", true);
         notifyConsole = c.getBoolean("notify.console", true);
+
+        // OP bypass: OP oyuncular filtre ve otomatik susturma/atma cezalarından muaf olur.
+        bypassEnabled = c.getBoolean("bypass.enabled", true);
+        bypassOp = c.getBoolean("bypass.op", true);
     }
 
     private void loadMessages() {
@@ -199,6 +205,11 @@ public class ChatGuard extends JavaPlugin implements Listener, TabExecutor {
     }
 
     // ------------------------------------------------------------------ ihlal isleme
+
+    private boolean isBypassed(Player p) {
+        return p.hasPermission("chatguard.bypass")
+                || (bypassEnabled && bypassOp && p.isOp());
+    }
 
     private boolean muteBlocks(Player p) {
         Long until = mutedUntil.get(p.getUniqueId());
@@ -292,7 +303,7 @@ public class ChatGuard extends JavaPlugin implements Listener, TabExecutor {
             return;
         }
         Player p = e.getPlayer();
-        if (p.hasPermission("chatguard.bypass")) {
+        if (isBypassed(p)) {
             return;
         }
         if (muteBlocks(p)) {
@@ -314,7 +325,7 @@ public class ChatGuard extends JavaPlugin implements Listener, TabExecutor {
             return;
         }
         Player p = e.getPlayer();
-        if (p.hasPermission("chatguard.bypass")) {
+        if (isBypassed(p)) {
             return;
         }
         String raw = e.getMessage();
@@ -348,7 +359,7 @@ public class ChatGuard extends JavaPlugin implements Listener, TabExecutor {
             return;
         }
         Player p = e.getPlayer();
-        if (p.hasPermission("chatguard.bypass")) {
+        if (isBypassed(p)) {
             return;
         }
         StringBuilder sb = new StringBuilder();
