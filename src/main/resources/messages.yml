@@ -1,0 +1,40 @@
+# ChatGuard mesajları (Kagawa Vanilla teması: mavi - beyaz)
+# Renkler: &#RRGGBB (hex) ve &7 gibi klasik kodlar. %yer% kısımlarını eklenti doldurur.
+# Değişiklikten sonra /chatguard reload çalıştırın.
+
+prefix: "&#2E8BFF&lᴋ&#58A2FF&lᴏ&#82B9FF&lʀ&#ABD1FF&lᴜ&#D5E8FF&lᴍ&#FFFFFF&lᴀ &8»"
+
+labels:
+  minute: "ᴅᴋ"
+  second: "ꜱɴ"
+  none: "ʏᴏᴋ"
+  action-mute: "ꜱᴜꜱᴛᴜʀᴜʟᴅᴜ (%time%)"
+  action-kick: "ꜱᴜɴᴜᴄᴜᴅᴀɴ ᴀᴛɪʟᴅɪ"
+  source-chat: "ꜱᴏʜʙᴇᴛ"
+  source-command: "ᴋᴏᴍᴜᴛ"
+  source-sign: "ᴛᴀʙᴇʟᴀ"
+  type-profanity: "ᴋᴜꜰᴜʀ"
+  type-advertising: "ʀᴇᴋʟᴀᴍ"
+
+messages:
+  blocked-profanity: "&#FF5555ᴍᴇꜱᴀᴊɪɴ ᴋᴜꜰᴜʀ ɪᴄᴇʀᴅɪɢɪ ɪᴄɪɴ ᴇɴɢᴇʟʟᴇɴᴅɪ. &7ʟᴜᴛꜰᴇɴ ᴋᴜʀᴀʟʟᴀʀᴀ ᴜʏ."
+  blocked-advertising: "&#FF5555ʙᴀꜱᴋᴀ ꜱᴜɴᴜᴄᴜ, ɪᴘ ʏᴀ ᴅᴀ ʙᴀɢʟᴀɴᴛɪ ᴘᴀʏʟᴀꜱᴀᴍᴀᴢꜱɪɴ."
+  strike-warning: "&#FF5555ᴜʏᴀʀɪ &#FFFFFF%count%&#FF5555. &7ᴛᴇᴋʀᴀʀʟᴀʀꜱᴀɴ ᴄᴇᴢᴀʟᴀɴᴅɪʀɪʟᴀᴄᴀᴋꜱɪɴ."
+  muted: "&#FF5555ᴄᴏᴋ ꜰᴀᴢʟᴀ ɪʜʟᴀʟ ʏᴀᴘᴛɪɢɪɴ ɪᴄɪɴ &#FFFFFF%time%&#FF5555 ꜱᴜꜱᴛᴜʀᴜʟᴅᴜɴ."
+  muted-active: "&#FF5555ꜱᴜꜱᴛᴜʀᴜʟᴍᴜꜱꜱᴜɴ. &7ᴋᴀʟᴀɴ ꜱᴜʀᴇ: &#FFFFFF%time%"
+  kicked: "&#FF5555ᴋᴜʀᴀʟʟᴀʀᴀ ᴜʏᴍᴀᴅɪɢɪɴ ɪᴄɪɴ ꜱᴜɴᴜᴄᴜᴅᴀɴ ᴀᴛɪʟᴅɪɴ."
+
+  staff-profanity: "&#3FA9FF%player% &7(%source%) ᴋᴜꜰᴜʀ ɪᴄᴇʀᴇɴ ʙɪʀ ᴍᴇꜱᴀᴊ ʏᴀᴢᴅɪ &8» &7ʏᴏɴᴛᴇᴍ: &#FFFFFF%method%"
+  staff-advertising: "&#3FA9FF%player% &7(%source%) ʀᴇᴋʟᴀᴍ ᴘᴀʏʟᴀꜱᴍᴀʏᴀ ᴄᴀʟɪꜱᴛɪ &8» &#FFFFFF%match%"
+  staff-punished: "&#3FA9FF%player% &7ᴄᴇᴢᴀʟᴀɴᴅɪʀɪʟᴅɪ: &#FFFFFF%action%"
+  staff-hover: "&7ᴏʀɪᴊɪɴᴀʟ ᴍᴇꜱᴀᴊ: "
+
+  no-permission: "&#FF5555ʙᴜ ᴋᴏᴍᴜᴛ ɪᴄɪɴ ʏᴇᴛᴋɪɴ ʏᴏᴋ."
+  reloaded: "&#55FF55ᴀʏᴀʀʟᴀʀ ᴠᴇ ᴍᴇꜱᴀᴊʟᴀʀ ʏᴇɴɪᴅᴇɴ ʏᴜᴋʟᴇɴᴅɪ."
+  usage-test: "&#FF5555ᴋᴜʟʟᴀɴɪᴍ: /chatguard test <mesaj>"
+  test-clean: "&#55FF55ʙᴜ ᴍᴇꜱᴀᴊ ᴛᴇᴍɪᴢ, ᴇɴɢᴇʟʟᴇɴᴍᴇᴢ."
+  test-blocked: "&#FF5555ᴇɴɢᴇʟʟᴇɴɪʀ &7(ᴛᴜʀ: &#FFFFFF%type%&7, ᴇꜱʟᴇꜱᴍᴇ: &#FFFFFF%match%&7, ʏᴏɴᴛᴇᴍ: &#FFFFFF%method%&7)"
+  player-not-found: "&#FF5555ᴏʏᴜɴᴄᴜ ʙᴜʟᴜɴᴀᴍᴀᴅɪ ʏᴀ ᴅᴀ ᴄᴇᴠʀɪᴍᴅɪꜱɪ."
+  strikes-info: "&#3FA9FF%player% &7ɪʜʟᴀʟ: &#FFFFFF%count%&7, ꜱᴜꜱᴛᴜʀᴍᴀ: &#FFFFFF%mute%"
+  strikes-cleared: "&#55FF55%player% ᴏʏᴜɴᴄᴜꜱᴜɴᴜɴ ɪʜʟᴀʟʟᴇʀɪ ᴠᴇ ꜱᴜꜱᴛᴜʀᴍᴀꜱɪ ᴛᴇᴍɪᴢʟᴇɴᴅɪ."
+  help: "&#3FA9FF/chatguard test <mesaj> &7- &#FFFFFFʙɪʀ ᴍᴇꜱᴀᴊɪɴ ᴇɴɢᴇʟʟᴇɴɪᴘ ᴇɴɢᴇʟʟᴇɴᴍᴇʏᴇᴄᴇɢɪɴɪ ᴅᴇɴᴇ.\n&#3FA9FF/chatguard strikes <oyuncu> &7- &#FFFFFFᴏʏᴜɴᴄᴜɴᴜɴ ɪʜʟᴀʟ ꜱᴀʏɪꜱɪ.\n&#3FA9FF/chatguard clear <oyuncu> &7- &#FFFFFFɪʜʟᴀʟʟᴇʀɪ ᴠᴇ ꜱᴜꜱᴛᴜʀᴍᴀʏɪ ᴛᴇᴍɪᴢʟᴇ.\n&#3FA9FF/chatguard reload &7- &#FFFFFFᴀʏᴀʀʟᴀʀɪ ʏᴇɴɪᴅᴇɴ ʏᴜᴋʟᴇ."

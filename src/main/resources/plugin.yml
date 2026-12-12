@@ -1,0 +1,22 @@
+name: ChatGuard
+version: '${project.version}'
+main: net.chatguard.ChatGuard
+api-version: '1.21'
+folia-supported: true
+author: Kagawa Network
+description: Otomatik kufur ve baska sunucu reklami engelleyici.
+commands:
+  chatguard:
+    description: ChatGuard yonetim komutu.
+    usage: /<command> [reload|test|strikes|clear]
+    aliases: [koruma]
+permissions:
+  chatguard.admin:
+    description: Yeniden yukleme, test ve ceza yonetimi.
+    default: op
+  chatguard.notify:
+    description: Engellenen mesaj bildirimlerini gorur.
+    default: op
+  chatguard.bypass:
+    description: Filtreye takilmaz.
+    default: false

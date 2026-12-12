@@ -1,0 +1,168 @@
+# ChatGuard ayarları
+# Mesajlar messages.yml dosyasındadır. Değişiklikten sonra /chatguard reload çalıştırın.
+#
+# ÖNEMLİ: advertising.allowed listesine kendi sunucu adresini (IP, alan adı, Discord daveti) mutlaka yaz,
+# yoksa oyuncular kendi sunucunun adresini yazınca da engellenir.
+
+settings:
+  enabled: true
+  check-chat: true
+  check-commands: true
+  check-signs: true
+  # Metin içeren ve kontrol edilecek komutlar (özel mesaj vb.)
+  commands:
+    - "msg"
+    - "tell"
+    - "w"
+    - "whisper"
+    - "r"
+    - "reply"
+    - "m"
+    - "t"
+    - "pm"
+    - "me"
+    - "say"
+    - "mail"
+  console-log: true
+
+profanity:
+  enabled: true
+  # Yazım hatasıyla gizlenmiş küfürleri de yakalar (örnek: oruspu). Sadece uzun kelimelerde çalışır.
+  fuzzy: true
+  fuzzy-min-length: 6
+  # TAM KELİME: sadece tek başına yazılırsa engellenir. Kısa kelimeler için (başka kelimelerin içinde geçmesin diye).
+  # Başına "!" koyarsan: oyuncu noktasız "ı" yazdıysa engellenmez (örnek: "sık sık" serbest, "sik" engelli).
+  exact:
+    - "amk"
+    - "aq"
+    - "oc"
+    - "!sik"
+    - "yarak"
+    - "yarrak"
+    - "amina"
+    - "pust"
+    - "ibne"
+    - "dick"
+    - "cock"
+    - "pussy"
+    - "cunt"
+    - "slut"
+    - "whore"
+    - "fuck"
+    - "shit"
+    - "bitch"
+    - "nigga"
+    - "nigger"
+  # KÖK: kelimenin içinde geçerse engellenir (sikerimsin, orospuluk gibi). Uzun ve ayırt edici olmalı.
+  roots:
+    - "orospu"
+    - "pezevenk"
+    - "pezevengi"
+    - "!siktir"
+    - "sikeyim"
+    - "sikerim"
+    - "!sikik"
+    - "amcik"
+    - "aminakoy"
+    - "gotveren"
+    - "kahpe"
+    - "serefsiz"
+    - "gavat"
+    - "yavsak"
+    - "dalyarak"
+    - "fuck"
+    - "shit"
+    - "bitch"
+    - "asshole"
+    - "bastard"
+    - "nigger"
+    - "nigga"
+    - "faggot"
+    - "motherfucker"
+  # İSTİSNA: masum ama kökleri içeren kelimeler (yanlış alarmı önler). Yanlış engellenen bir kelime olursa buraya ekle.
+  whitelist:
+    - "scunthorpe"
+    - "shiitake"
+    - "snigger"
+    - "sniggered"
+    - "niger"
+    - "niggardly"
+    - "bigger"
+    - "sikke"
+    - "sikinti"
+    - "amsterdam"
+    - "bitchute"
+    - "dayarak"
+
+advertising:
+  enabled: true
+  block-ips: true
+  block-domains: true
+  block-links: true
+  block-discord-invites: true
+  # İZİNLİ adresler: kendi sunucunun IP'si, alan adı ve Discord daveti. Alt alan adları da izinli sayılır (play.ornek.com).
+  # Örnek: ["ornek.com", "123.45.67.89", "discord.gg/ornek"]
+  allowed: []
+  # Alan adı olarak sayılacak uzantılar
+  tlds:
+    - "com"
+    - "net"
+    - "org"
+    - "gg"
+    - "io"
+    - "xyz"
+    - "tk"
+    - "fun"
+    - "pro"
+    - "host"
+    - "club"
+    - "online"
+    - "site"
+    - "world"
+    - "cc"
+    - "eu"
+    - "ru"
+    - "de"
+    - "co"
+    - "info"
+    - "biz"
+    - "com.tr"
+    - "net.tr"
+    - "org.tr"
+    - "network"
+    - "games"
+    - "pw"
+    - "ml"
+    - "ga"
+    - "cf"
+    - "gq"
+    - "ovh"
+    - "rocks"
+    - "live"
+    - "store"
+    - "tech"
+    - "space"
+    - "top"
+    - "lol"
+    - "wtf"
+
+punishment:
+  enabled: true
+  # Bu süre boyunca ihlal etmezse sayaç sıfırlanır
+  reset-after-seconds: 600
+  # İhlal sayısına göre ceza. action: mute (susturma) veya kick (sunucudan atma)
+  steps:
+    "3":
+      action: mute
+      seconds: 60
+    "5":
+      action: mute
+      seconds: 300
+    "8":
+      action: kick
+
+notify:
+  enabled: true
+  profanity: true
+  advertising: true
+  console: true
